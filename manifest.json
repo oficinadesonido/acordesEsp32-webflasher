@@ -1,0 +1,13 @@
+{
+  "name": "acordesEsp32",
+  "version": "v0.8-presets",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "firmware/acordesEsp32.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
